@@ -1,0 +1,23 @@
+{
+  "name": "sports-tournament-system",
+  "version": "1.0.0",
+  "description": "Full Stack Sports Tournament Management System",
+  "main": "index.js",
+  "scripts": {
+    "setup": "npm run install:all && node setup.js",
+    "install:all": "npm install && npm run install:backend && npm run install:frontend",
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "clean-start": "node clean-start.js",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "seed": "cd backend && npm run data:import",
+    "build": "cd frontend && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "cross-env": "^10.1.0",
+    "kill-port": "^2.0.1"
+  }
+}
